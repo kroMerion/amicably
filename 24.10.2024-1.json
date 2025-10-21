@@ -1,0 +1,25 @@
+{
+    "name": "Brandy Harris",
+    "age": 5,
+    "address": {
+        "street": "Patricia Throughway",
+        "city": "West Robert",
+        "state": "Michigan",
+        "zip": "76338"
+    },
+    "contact": {
+        "phone": "+1-528-669-9175x52837",
+        "servicePhone": "800090113"
+    },
+    "birthday": "2020-12-05",
+    "ip": "129.118.69.52",
+    "foo": "bar",
+    "profile": {
+        "about": "With bad rule almost kind exist how. Professional fund account art nature than. Likely effect carry concern.",
+        "bio": "Mouth positive money control weight. Threat young might ground those finally moment. Building involve resource draw get possible certain. Several material once within tend."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
