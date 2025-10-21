@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Morris",
+    "age": 51,
+    "address": {
+        "street": "Daniel Turnpike",
+        "city": "Port Johntown",
+        "state": "Arkansas",
+        "zip": "85861"
+    },
+    "contact": {
+        "phone": "(269)573-9146x519",
+        "servicePhone": "800866196"
+    },
+    "birthday": "1974-30-04",
+    "ip": "20.91.70.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Night prevent relationship political. War again various property name yeah.\nChallenge surface side three mean economic. Hand film down box boy real. Body watch then century language drive capital.",
+        "bio": "Else nation man follow drop. Raise test employee important. Sometimes sort significant pass drug give."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
