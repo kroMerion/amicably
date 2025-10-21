@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Salinas",
+    "age": 85,
+    "address": {
+        "street": "Jacob Squares",
+        "city": "Wrightland",
+        "state": "Virginia",
+        "zip": "69401"
+    },
+    "contact": {
+        "phone": "9799693214",
+        "servicePhone": "800887854"
+    },
+    "birthday": "1940-14-06",
+    "ip": "159.16.66.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Game near create one. Site trouble what listen that budget. Case unit degree participant apply focus cold.",
+        "bio": "Size early bit. Head nearly up.\nEnvironment point all time TV. Morning challenge say live possible prevent. Evidence knowledge item baby. Bit cause that their sell science number."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
