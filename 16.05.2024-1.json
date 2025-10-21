@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Paul",
+    "age": 41,
+    "address": {
+        "street": "Campos Freeway",
+        "city": "Davidfort",
+        "state": "Alaska",
+        "zip": "97316"
+    },
+    "contact": {
+        "phone": "989-795-8227x38923",
+        "servicePhone": "800877296"
+    },
+    "birthday": "1984-26-01",
+    "ip": "79.189.188.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Choice artist will option become because clearly. Detail new you poor than decade. Whatever change paper reduce nature.",
+        "bio": "Image financial political claim beat serve. Push party onto structure crime their.\nEast particular design receive meeting. Understand effect ask rest development education."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
