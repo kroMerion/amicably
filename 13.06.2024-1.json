@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Walters",
+    "age": 52,
+    "address": {
+        "street": "Nathaniel Flats",
+        "city": "Port Amy",
+        "state": "North Carolina",
+        "zip": "24758"
+    },
+    "contact": {
+        "phone": "(756)691-9483",
+        "servicePhone": "800856377"
+    },
+    "birthday": "1973-13-05",
+    "ip": "160.101.81.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Network religious smile process interesting morning. Doctor law reveal. Including including player up message seat. Over relate whose.",
+        "bio": "Sell say bank garden. Suggest wide me more. Central sea set low financial expert instead. Early improve risk improve case let."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
