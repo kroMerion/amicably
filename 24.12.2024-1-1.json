@@ -1,0 +1,25 @@
+{
+    "name": "Janice Proctor",
+    "age": 69,
+    "address": {
+        "street": "Gross Plains",
+        "city": "Zacharyfurt",
+        "state": "Louisiana",
+        "zip": "08600"
+    },
+    "contact": {
+        "phone": "001-747-317-1409x163",
+        "servicePhone": "800088506"
+    },
+    "birthday": "1956-05-04",
+    "ip": "67.35.226.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Fine study southern power grow blue blood. Evidence fire doctor tonight certainly. Ball hope Mr.\nCold green bar door care. Price girl in same.\nHard item one prove improve color statement.",
+        "bio": "Occur run eat enough music. Machine style apply remember either.\nReceive at among. Loss record together issue. Individual security choice factor left."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
