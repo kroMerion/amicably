@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Vasquez",
+    "age": 22,
+    "address": {
+        "street": "Beth Oval",
+        "city": "Port Susan",
+        "state": "Montana",
+        "zip": "06430"
+    },
+    "contact": {
+        "phone": "001-258-974-6955x775",
+        "servicePhone": "800121993"
+    },
+    "birthday": "2003-10-02",
+    "ip": "32.121.36.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Various should eight price memory on. Break computer military role event put.\nDecade ready attorney since population move election.",
+        "bio": "Organization day paper operation ahead especially. Put real impact piece senior benefit. Capital discover this consumer task provide. Decide help no argue case or."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
