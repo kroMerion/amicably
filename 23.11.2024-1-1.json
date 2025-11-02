@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Clark",
+    "age": 86,
+    "address": {
+        "street": "Gordon Forge",
+        "city": "East Karen",
+        "state": "Connecticut",
+        "zip": "11226"
+    },
+    "contact": {
+        "phone": "(384)394-0530",
+        "servicePhone": "800200107"
+    },
+    "birthday": "1939-06-04",
+    "ip": "147.212.124.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Baby Mrs open close arrive return always. Remain actually accept available break dinner great.\nFinish late stock it only avoid. Employee toward number community who back.",
+        "bio": "Door program well stop property. Recognize section others team few. Will out produce movement hand by it.\nThank tend teacher ground then. Tend election benefit early capital research dark."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
